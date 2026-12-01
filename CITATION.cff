@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use BPMN Studio in research, technical reports, or software projects, please cite the archived Zenodo technical report and this repository."
+type: software
+title: "BPMN Studio: Local Privacy-First AI Studio for Deterministic Text-to-BPMN 2.0 Process Modeling"
+authors:
+  - family-names: "Marrei"
+    given-names: "Markus"
+license: Apache-2.0
+repository-code: "https://github.com/MarkusMarrei/bpmn-studio"
+url: "https://doi.org/10.5281/zenodo.24728443"
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - "BPMN 2.0"
+  - "Local LLM"
+  - "GGUF"
+  - "Business Process Modeling"
+  - "Process Logic Audit"
+  - "Topological Graph Layout"
+  - "Python DSL"
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "Marrei"
+      given-names: "Markus"
+  title: "BPMN Studio: A Dual-Engine Local AI Architecture for Deterministic Text-to-BPMN 2.0 Process Modeling and Automated Logical Auditing"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.24728443"
+  url: "https://doi.org/10.5281/zenodo.24728443"
+  institution:
+    name: "Zenodo"

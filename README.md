@@ -13,6 +13,7 @@
   <a href="https://www.omg.org/spec/BPMN/2.0/"><img src="https://img.shields.io/badge/BPMN-2.0.2%20Compliant-orange.svg" alt="BPMN 2.0"></a>
   <a href="https://huggingface.co/prism-ml/Bonsai-2-27B-GGUF"><img src="https://img.shields.io/badge/Local%20LLM-Bonsai%202%20%7C%20Qwen%202.5-purple.svg" alt="Local LLM"></a>
   <a href="#"><img src="https://img.shields.io/badge/Languages-RU%20%7C%20EN%20%7C%20DE%20%7C%20FR%20%7C%20ES-blueviolet.svg" alt="Languages"></a>
+  <a href="https://doi.org/10.5281/zenodo.24728443"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24728443.svg" alt="Zenodo DOI"></a>
 </p>
 
 ---
@@ -149,6 +150,38 @@ chmod +x run.sh
 | **Qwen 2.5 3B** | 3.0 Billion | Q4_K_M | ~2.15 GB | 4.0 GB | 6.0 GB | 8 GB RAM machines |
 | **Qwen 2.5 7B** | 7.0 Billion | Q4_K_M | ~4.68 GB | 6.5 GB | 10.0 GB | Modern workstations |
 | **External Ollama** | Any | Remote / Local | 0 MB | 500 MB | 1.0 GB | Existing Ollama / LM Studio |
+
+---
+
+## 📚 Technical Report & Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24728443.svg)](https://doi.org/10.5281/zenodo.24728443)
+
+A comprehensive bilingual (**English + Russian**) technical report documenting the engineering architecture, failure analysis, and empirical evaluation of **BPMN Studio** is permanently archived on **Zenodo**:
+
+> **BPMN Studio: A Dual-Engine Local AI Architecture for Deterministic Text-to-BPMN 2.0 Process Modeling and Automated Logical Auditing**  
+> **Author:** Markus Marrei · **Published:** December 1, 2026 · **Format:** Open-Access PDF (Part I: English, Part II: Russian)  
+> **Zenodo Record:** [https://zenodo.org/records/24728443](https://zenodo.org/records/24728443) · **DOI:** [`10.5281/zenodo.24728443`](https://doi.org/10.5281/zenodo.24728443)
+
+The report covers:
+- Separation of semantic extraction (`Engine 1`: quantized Bonsai 2 / Qwen 2.5 via `llama.cpp`) and deterministic 2D BPMNDI compilation (`Engine 2`: BFS layering, adaptive node sizing, orthogonal collision-free routing).
+- Fault-tolerant `AutoScope` DSL execution and BIOC amber dead-end business-logic auditing.
+- Rejected architectural approaches, comparative evaluation, and explicit applicability boundaries.
+
+If you use **BPMN Studio** in research, enterprise architecture, or engineering documentation, please cite it using:
+
+```bibtex
+@techreport{marrei2026bpmnstudio,
+  author       = {Marrei, Markus},
+  title        = {{BPMN Studio: A Dual-Engine Local AI Architecture for Deterministic Text-to-BPMN 2.0 Process Modeling and Automated Logical Auditing}},
+  year         = {2026},
+  month        = dec,
+  institution  = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24728443},
+  url          = {https://doi.org/10.5281/zenodo.24728443}
+}
+```
 
 ---
 
